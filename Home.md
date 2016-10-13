@@ -10,12 +10,9 @@ Hotel Tokas is a restaurant which is situated in Neemrana, Rajasthan. Its a star
 I have created a website for Hotel Tokas using **HTML, CSS, Javascript **and also some libraries like **Bootstrap and jquery**. 
 I have not used any wix.com or wordpress.com or any other templates. I have done by myself using **Brackets** text editor. Though it seems simple, its my first website created by myself. I just learning web development part right now,so it would helped me lot to learn about website structure and styling of website using various css properties and so on. 
 
-### Snapshots of the website
+### Tags
 ***
-![Main Page](https://goo.gl/photos/8jqEQHVdoewaee9s5)
-![Different Tab in page](https://goo.gl/photos/YQdtzabSJZVVuSyMA)
-![Menu page](https://goo.gl/photos/rmRPRQCM7caaTeyc9)
-![Rooms page](https://goo.gl/photos/K6kt81jTySDqR6Xz8)
+_Hotels in Neemrana, Best Hotel in Neemrana, Best Rooms in Neemrana, Budget Hotel in Neemnrana, Best Rooms in Neemrana, Banquet Hall in Neemrana, Cheap Hotel in Neemrana, Hotel Neemrana, Neemrana Hotel, Hotel in Neemrana, Restaurants in Neemrana._
 
 ### Authors and Contributors
 ***
