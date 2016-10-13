@@ -2,7 +2,7 @@
 ***
 Hotel Tokas is a restaurant which is situated in Neemrana, Rajasthan. Its a star hotel where quality foods are available. They also provide rooms for accommodation which would be well maintained and suitable for all. It is among the most highly rated economy hotel in the Neemrana city, and offers you an elaborate range of services and facilities even on a modest budget. 
 
-![Hotel Tokas](images/non veg main.jpg)
+![Hotel tokas](Hotel-Tokas/images/motel-tokas-midway (3).jpg)
 
 
 ### My Work
