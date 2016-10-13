@@ -16,6 +16,5 @@ _Hotels in Neemrana, Best Hotel in Neemrana, Best Rooms in Neemrana, Budget Hote
 My GitHub Page : [https://github.com/KarthikRam001](https://github.com/KarthikRam001)
 Mail id: dvkarthik01@gmail.com
 
-### Support or Contact
-Having trouble with Pages? Check out our [documentation](https://help.github.com/pages) or [contact support](https://github.com/contact) and we’ll help you sort it out.
+
 
